@@ -1,0 +1,25 @@
+dxl_node:
+  ros__parameters:
+    device_name: "/dev/ttyUSB1"
+    dxl_id: 11
+    baudrate: 1000000
+    control_period_ms: 50
+
+control_logic_node:
+  ros__parameters:
+    angle_min_mode0: 133.0
+    angle_max_mode0: 165.0
+
+    angle_min_mode1: 130.0
+    angle_max_mode1: 160.0
+
+    current_mode0: 25
+    current_mode1: 200
+
+    goal_position_mode0: 170.0
+    goal_position_mode1: 170.0
+    mode_change_time_sec: 2.0
+    zero_linear_duration_sec: 3.0
+    robot_up_min_angle: 180.0
+    robot_up_max_angle: 230.0
+    robot_up_hold_time_sec: 3.0
